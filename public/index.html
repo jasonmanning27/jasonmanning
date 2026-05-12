@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jason Manning</title>
+    <meta name="description" content="Jason Manning's personal website, software projects, photography, and contact information.">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Jason Manning home">Jason Manning</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#photography">Photography</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero-section">
+        <div class="hero-copy">
+          <p class="eyebrow">Person. Developer. Photographer.</p>
+          <h1>Jason Manning</h1>
+          <p class="lead">I build useful software, keep learning in public, and make space for the parts of life that are better noticed than rushed.</p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero-photo" aria-label="Featured photography preview">
+          <img src="/photos/hero-placeholder.svg" alt="Abstract darkroom-inspired photography placeholder">
+        </div>
+      </section>
+
+      <section id="about" class="content-section about-grid">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Building with curiosity and care.</h2>
+        </div>
+        <div class="section-copy">
+          <p>I am a developer with a practical streak: I like tools that remove friction, interfaces that feel calm, and systems that make the next step clearer.</p>
+          <p>This site is intentionally small for now. It gives me a home for software work, photography, notes about what I am exploring, and a direct way to reach me.</p>
+        </div>
+      </section>
+
+      <section id="projects" class="content-section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Projects</p>
+            <h2>Software work</h2>
+          </div>
+          <a class="text-link" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+        <div id="projectGrid" class="project-grid"></div>
+      </section>
+
+      <section id="photography" class="content-section photo-section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Photography</p>
+            <h2>Selected frames</h2>
+          </div>
+        </div>
+        <div id="photoGrid" class="photo-grid"></div>
+      </section>
+
+      <section id="contact" class="content-section contact-section">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Say hello.</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:hello@jasonmanning.me">hello@jasonmanning.me</a>
+          <a class="button" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="button" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Jason Manning</span>
+      <span>jasonmanning.me</span>
+    </footer>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
