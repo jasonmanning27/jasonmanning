@@ -4,7 +4,7 @@ import { extname, join, normalize, resolve } from "node:path";
 import { URL } from "node:url";
 
 const root = process.cwd();
-const publicDir = join(root, "public");
+const publicDir = root;
 const port = Number(process.env.PORT || 3000);
 
 const mimeTypes = {

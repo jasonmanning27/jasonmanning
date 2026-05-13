@@ -12,12 +12,12 @@ Open `http://127.0.0.1:3000`.
 
 ## Edit Content
 
-- Main page markup: `public/index.html`
-- Styles: `public/styles.css`
-- Project cards and photo list: `public/app.js`
-- Photography files: `public/photos/`
+- Main page markup: `index.html`
+- Styles: `styles.css`
+- Project cards and photo list: `app.js`
+- Photography files: `photos/`
 
-To add a photo, put the image in `public/photos/`, then add it to `photoManifest` in `public/app.js`:
+To add a photo, put the image in `photos/`, then add it to `photoManifest` in `app.js`:
 
 ```js
 {
@@ -36,4 +36,4 @@ The cleanest low-maintenance path is GitHub Pages:
 3. Enable GitHub Pages for the repository.
 4. In GoDaddy DNS, point `jasonmanning.me` to GitHub Pages.
 
-This project has no build step, so the `public/` folder can also be deployed to Netlify, Vercel, Cloudflare Pages, or any static web host.
+This project has no build step, so the repository root can also be deployed to Netlify, Vercel, Cloudflare Pages, or any static web host.
